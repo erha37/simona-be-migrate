@@ -25,10 +25,12 @@ const homeRoutes = require('./src/routes/homeRoutes');
 const contactsRoutes = require('./src/routes/contactsRoutes');
 const authRoutes = require('./src/routes/authRoutes');
 const groupsRoutes = require('./src/routes/groupsRoutes');
+const spmUploadRoutes = require('./src/routes/spmUploadRoutes');
 app.use('/api', homeRoutes);
 app.use('/api', contactsRoutes);
 app.use('/api', authRoutes);
 app.use('/api', groupsRoutes);
+app.use('/api', spmUploadRoutes);
 
 // Health check
 app.get('/api/health', (req, res) => {

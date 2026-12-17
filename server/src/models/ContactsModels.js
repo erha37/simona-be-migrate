@@ -1,4 +1,4 @@
-const { Satker, SpmKegiatan } = require('./index');
+const { Satker, SpmKegiatan } = require('.');
 
 class ContactsModels {
   async getSatker() {
